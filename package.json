@@ -1,0 +1,13 @@
+{
+  "name": "weather-cli-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js CLI weather application using only built-in modules.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["weather", "cli", "nodejs"],
+  "author": "",
+  "license": "MIT"
+}
