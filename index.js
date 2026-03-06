@@ -1,11 +1,4 @@
-// index.js
-// Entry point for the CLI weather app
 import { getWeatherForCity } from './api.js';
-
-/**
- * Entry point for the weather CLI app.
- * Reads city name from command-line arguments and displays weather info.
- */
 async function main() {
   const [, , ...args] = process.argv;
   const city = args.join(' ').trim();
@@ -16,7 +9,6 @@ async function main() {
   }
   try {
     const weather = await getWeatherForCity(city);
-    // Add a separating line and use degree symbol
     console.log('\n==============================');
     console.log(weather);
     console.log('==============================\n');
@@ -31,5 +23,4 @@ async function main() {
     process.exit(1);
   }
 }
-
 main();
